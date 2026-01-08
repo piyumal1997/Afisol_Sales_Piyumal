@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\piyum\\source\\repos\\Sales_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\editinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\editinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\editinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\editinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\editinvoice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\editinvoice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\addinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\addinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\reportviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\reportviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|c:\\users\\piyum\\source\\repos\\sales_system\\sales_system\\dal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BFB578-6A34-4C0C-B164-D3B597A613E1}|Sales_System\\Sales_System.csproj|solutionrelative:sales_system\\dal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditInvoice.cs",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\EditInvoice.cs",
+              "RelativeDocumentMoniker": "Sales_System\\EditInvoice.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\EditInvoice.cs",
+              "RelativeToolTip": "Sales_System\\EditInvoice.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwD4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:21:38.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditInvoice.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\EditInvoice.Designer.cs",
+              "RelativeDocumentMoniker": "Sales_System\\EditInvoice.Designer.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\EditInvoice.Designer.cs",
+              "RelativeToolTip": "Sales_System\\EditInvoice.Designer.cs",
+              "ViewState": "AgIAAKwBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:21:05.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditInvoice.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\EditInvoice.cs",
+              "RelativeDocumentMoniker": "Sales_System\\EditInvoice.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\EditInvoice.cs [Design]",
+              "RelativeToolTip": "Sales_System\\EditInvoice.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:20:55.373Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Sales_System\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\Models\\Product.cs",
+              "RelativeToolTip": "Sales_System\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:13:17.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\DAL\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Sales_System\\DAL\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\DAL\\DatabaseHelper.cs",
+              "RelativeToolTip": "Sales_System\\DAL\\DatabaseHelper.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwDoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:55:21.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddInvoice.cs",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\AddInvoice.cs",
+              "RelativeDocumentMoniker": "Sales_System\\AddInvoice.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\AddInvoice.cs",
+              "RelativeToolTip": "Sales_System\\AddInvoice.cs",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAAAG8BAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:54:22.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportViewer.cs",
+              "DocumentMoniker": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\ReportViewer.cs",
+              "RelativeDocumentMoniker": "Sales_System\\ReportViewer.cs",
+              "ToolTip": "C:\\Users\\piyum\\source\\repos\\Sales_System\\Sales_System\\ReportViewer.cs",
+              "RelativeToolTip": "Sales_System\\ReportViewer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwFcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:52:15.858Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
